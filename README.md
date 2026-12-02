@@ -72,6 +72,6 @@ Potential improvements, depending on the audit findings, include:
 This project can demonstrate practical experience in application development, data management, user interaction, debugging, and code review, depending on the implementation.
 
 ## Author
-
+Dwiz Kumar
 Created as a software development practice project."# Reading-List-App" 
 "# Reading-List-App" 
